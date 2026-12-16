@@ -4,7 +4,7 @@
 
 > 🔒 The source code is private while I keep developing the app ahead of launch. This repository shows what it does and how it's built.
 
-![Dashboard screenshot](screenshots/dashboard.png)
+![RentNudge sign-in screen](screenshots/signin.png)
 
 ---
 
